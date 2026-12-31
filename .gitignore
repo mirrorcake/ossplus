@@ -1,0 +1,10 @@
+/build/*
+!/build/.keep
+/cmd/ossp.dev
+*.test
+coverage.*
+.stscache*
+*.lock
+ak*.json
+oss_ak*.json
+*.temp
